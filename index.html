@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ea">
+  <meta name="description" content="Apex Table is a fictional restaurant in Bengaluru. Explore the menu or try a table enquiry.">
+  <title>Apex Table — Bowls, Blends & Parfaits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Lilita+One&family=Poppins:wght@500;600;700&family=Caveat+Brush&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css?v=2.5">
+  <script src="media.js?v=2.0" defer></script>
+  <script src="site.js?v=2.5" defer></script>
+  <script src="menu.js?v=2.5" defer></script>
+  <script src="bowl.js?v=2.5" defer></script>
+  <script src="parfait.js?v=2.5" defer></script>
+</head>
+<body class="light">
+  <a class="skip" href="#menu">Skip to the menu</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home"><span class="brand-mark" aria-hidden="true"></span>APEX<span>TABLE</span></a>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#enquiry">Table enquiry <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+  </header>
+  <main>
+    <section class="vortex light" id="home" aria-labelledby="hero-title">
+      <div class="hero-pin">
+        <div class="hero-light" aria-hidden="true"></div>
+        <div class="vortex-stage" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Menu gallery. Use the arrow keys to move through 14 cards and Enter to open the active card.">
+          <div id="vortex-render"></div><div id="vortex-fallback"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><i></i> BOWLS · BLENDS · PARFAITS <b></b> BENGALURU</p>
+          <h1 id="hero-title"><b class="hero-line">Fresh bowls<span>.</span></b><b class="hero-line">Bright blends<span>.</span></b></h1>
+          <p class="hero-description">Build your own poke bowl, pick a fruit smoothie, and layer a berry parfait.</p>
+          <a class="pill acid" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="archive-tools">
+          <button id="theme" type="button" aria-label="Switch to dark theme" aria-pressed="true">☀</button>
+          <button id="archive-button" type="button" aria-haspopup="dialog">Menu gallery <sup>14</sup></button>
+        </div>
+        <div class="hero-rail" aria-hidden="true"><i id="hero-meter"></i></div>
+        <div class="hero-bottom">
+          <button id="archive-prev" aria-label="Previous dish card" type="button">←</button>
+          <button id="archive-next" aria-label="Next dish card" type="button">→</button>
+          <button id="archive-active" type="button"><span id="archive-number">01 / 14</span><strong id="archive-title">Salmon Poke</strong></button>
+          <span class="scroll-hint">↓ &nbsp; SCROLL TO EXPLORE</span>
+        </div>
+        <div id="follow" aria-hidden="true"></div>
+        <dialog id="archive-index" class="archive-dialog" aria-labelledby="index-title"><div class="dialog-head"><h2 id="index-title">Menu gallery</h2><button class="close" type="button" data-close aria-label="Close menu gallery">×</button></div><div id="archive-list"></div></dialog>
+        <dialog id="archive-case" class="case-dialog" aria-labelledby="case-title">
+          <div id="case-slot"></div><img id="case-image" alt="">
+          <div class="case-copy"><p class="eyebrow" id="case-counter"></p><h2 id="case-title"></h2><p id="case-description"></p><div class="case-controls"><button id="case-prev" type="button" aria-label="Previous dish card">←</button><button id="case-next" type="button" aria-label="Next dish card">→</button></div></div>
+          <button class="close" type="button" data-close autofocus aria-label="Close dish card">×</button>
+        </dialog>
+      </div>
+    </section>
+    <section id="menu" class="menu-section" aria-labelledby="menu-title">
+      <div class="section-inner">
+        <header class="section-heading"><div><p class="eyebrow"><i></i> THE MENU</p><h2 id="menu-title">Make it yours<span>.</span></h2></div><p>Start with a bowl, add something cold, and finish with a parfait you layer yourself.</p></header>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <button class="menu-art bowl-art" type="button" data-experience="bowl" aria-label="Open the bowl builder"><span class="art-type" aria-hidden="true">POKE</span><span id="menu-bowl-image" aria-hidden="true"></span><span class="art-arrow" aria-hidden="true">↗</span></button>
+            <div class="menu-info"><div><h3>Build a bowl</h3><p>Sushi rice, your choice of toppings, house sauces and a side.</p></div><span>FROM ₹399</span></div>
+          </article>
+          <article class="menu-card">
+            <button class="menu-art blend-art" type="button" data-experience="blend" aria-label="Browse the smoothie flavours"><span class="art-type" aria-hidden="true">BERRY</span><span id="menu-blend-image" aria-hidden="true"></span><span class="art-arrow" aria-hidden="true">↗</span></button>
+            <div class="menu-info"><div><h3>Cold blends</h3><p>Berry, kiwi, banana or strawberry. Pick your flavour.</p></div><span>₹249</span></div>
+          </article>
+          <article class="menu-card">
+            <button class="menu-art parfait-art" type="button" data-experience="parfait" aria-label="Open the parfait builder"><span class="art-type" aria-hidden="true">PARFAIT</span><video id="menu-parfait-video" muted playsinline preload="metadata" aria-hidden="true"></video><span class="art-arrow" aria-hidden="true">↗</span></button>
+            <div class="menu-info"><div><h3>Layer a parfait</h3><p>House granola, Greek yogurt, berry compote and wildflower honey.</p></div><span>FROM ₹175</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="enquiry" class="enquiry-section" aria-labelledby="enquiry-title">
+      <div class="section-inner enquiry-grid">
+        <div class="enquiry-copy">
+          <p class="eyebrow"><i></i> TABLE ENQUIRY</p><h2 id="enquiry-title">Pull up<br>a chair<span>.</span></h2><p>Tell us when you’d like to come and how many seats you need.</p>
+          <dl><div><dt>Service</dt><dd>Tuesday–Sunday · 12:00–22:00</dd></div><div><dt>Location</dt><dd>Indiranagar, Bengaluru</dd></div></dl>
+        </div>
+        <form id="table-form" novalidate>
+          <div class="field"><label for="guest-name">Name</label><input id="guest-name" name="name" autocomplete="name" placeholder="Your name" maxlength="80" required aria-describedby="name-error"><small id="name-error"></small></div>
+          <div class="field"><label for="guest-email">Email</label><input id="guest-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="120" required aria-describedby="email-error"><small id="email-error"></small></div>
+          <div class="field"><label for="guest-date">Date</label><input id="guest-date" name="date" type="date" required aria-describedby="date-error"><small id="date-error"></small></div>
+          <div class="field"><label for="guest-time">Time (IST)</label><select id="guest-time" name="time" required aria-describedby="time-error"><option value="">Select a time</option></select><small id="time-error"></small></div>
+          <div class="field"><label for="guest-size">Party size</label><select id="guest-size" name="size" required aria-describedby="size-error"><option value="">Select guests</option></select><small id="size-error"></small></div>
+          <div class="field notes-field"><label for="guest-notes">Anything we should know? <span>(optional)</span></label><textarea id="guest-notes" name="notes" rows="2" maxlength="250" placeholder="Allergies, access needs or an occasion"></textarea></div>
+          <button class="pill acid form-submit" type="submit">Send table enquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Fictional restaurant demo. Form details stay on this page.</p>
+          <p id="form-result" class="form-result" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="#home"><span class="brand-mark" aria-hidden="true"></span>APEX<span>TABLE</span></a><p>Fictional restaurant · Bengaluru</p><a href="#home">Back to top ↑</a></footer>
+  <dialog id="experience" class="experience" aria-labelledby="experience-name">
+    <div class="experience-bar"><h2 id="experience-name"></h2><button class="close" type="button" data-close aria-label="Close menu experience">×</button></div>
+    <div id="experience-content"></div>
+  </dialog>
+</body>
+</html>
